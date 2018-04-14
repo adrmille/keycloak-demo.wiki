@@ -1,4 +1,4 @@
-# keycloak-demo
+# Keycloak demo
 
 ## Keycloack sources
 https://github.com/keycloak/keycloak
