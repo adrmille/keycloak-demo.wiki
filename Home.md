@@ -35,7 +35,7 @@ https://github.com/metadatacenter/cedar-docs/wiki/Configuring-Keycloak-to-use-Go
 3. In the following window, select Web application as Application type
 4. In the Authorized Redirect URI: you have to specify your Keycloak URI, relative to your Realm (see previous chapter)  
 in our case https://localhost:8080/auth/realms/master/broker/google/endpoint  
-6. Update Keycloack "Identity Providers" with the ClientID and Secret (see previous chapter)
+6. Update Keycloack "Identity Providers" with the ClientID and Secret (see previous steps)
 7. Go to: https://console.developers.google.com/
 8. Search for "Google+ API" application
 9. Click "Enable"
